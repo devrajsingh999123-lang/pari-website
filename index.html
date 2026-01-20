@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Pari 🩷</title>
+
+<style>
+body{
+  margin:0;
+  background:#ffd6e8;
+  font-family:'Segoe UI',sans-serif;
+  text-align:center;
+  overflow:hidden;
+}
+
+/* LOCK SCREEN */
+#lock{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.box{
+  background:#fff0f6;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 0 20px pink;
+}
+input{
+  font-size:20px;
+  padding:8px;
+  width:160px;
+  text-align:center;
+}
+button{
+  margin-top:15px;
+  padding:8px 20px;
+  border:none;
+  border-radius:20px;
+  background:#ff4f9a;
+  color:white;
+}
+#error{color:red;margin-top:10px}
+
+/* SECTIONS */
+.section{
+  display:none;
+  padding:50px 20px;
+  max-width:700px;
+  margin:auto;
+  line-height:1.6;
+}
+h2{color:#ff2f92}
+
+/* FLOWER */
+.flower{
+  font-size:40px;
+  margin-top:30px;
+  cursor:pointer;
+}
+
+/* HEARTS */
+.heart{
+  position:fixed;
+  font-size:18px;
+  opacity:0.7;
+  animation:float 6s linear infinite;
+}
+@keyframes float{
+  from{transform:translateY(100vh)}
+  to{transform:translateY(-10vh)}
+}
+.top{
+  animation:fall 6s linear infinite;
+}
+@keyframes fall{
+  from{transform:translateY(-10vh)}
+  to{transform:translateY(100vh)}
+}
+
+/* BIG WATERMARK */
+.watermark{
+  position:fixed;
+  font-size:30px;
+  color:rgba(255,105,180,0.4);
+  animation:fade 4s linear forwards;
+}
+@keyframes fade{
+  0%{opacity:0}
+  20%{opacity:1}
+  80%{opacity:1}
+  100%{opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOCK SCREEN -->
+<div id="lock">
+  <div class="box">
+    <h2>🐱🔒 Website is Locked</h2>
+    <p>Enter Sweetii’s phone password</p>
+    <input id="pass" type="password"><br>
+    <button onclick="unlock()">Unlock 💖</button>
+    <div id="error"></div>
+    <p>Hint: you already know this 😽</p>
+  </div>
+</div>
+
+<!-- SECTION 1 : TIME + SOFT ENTRY -->
+<div class="section" id="s1">
+  <h2 id="greet"></h2>
+  <b>Hey Pariii 🌷</b><br><br>
+  Aap yaha aaye ho to shayad thoda sa waqt nikaal ke hi aaye honge…<br><br>
+  Bas yehi kehna tha ki<br>
+  mujhe acha lagta hai jab aap thoda sa bhi ruk ke meri baat padh lete ho 😊<br><br>
+  Aaj ka din kaisa bhi ho,<br>
+  yaha aate hi thoda sa light feel karna…<br>
+  bas wahi chahta hoon.
+  <div class="flower" onclick="next(1)">🌺<br>Touch the flower</div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section" id="s2">
+  <h2>🌸 Genuine Compliment</h2>
+  Pari, sach bolu to<br>
+  aapki sabse achi baat ye hai ki<br>
+  aap bina try kiye bhi bohot pretty lagte ho 😻<br><br>
+  Aur sirf looks nahi,<br>
+  aapki baaton me, aapke reactions me,<br>
+  ek alag si softness hai jo naturally dil ko chu jaati hai.<br><br>
+  Kabhi kabhi shayad aap khud notice nahi karti,<br>
+  par aap bohot special ho…<br>
+  kam se kam mere liye 💗
+  <div class="flower" onclick="next(2)">🌺<br>Touch the flower</div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section" id="s3">
+  <h2>🌸 Care</h2>
+  Paruuu 🫶<br>
+  mujhe aapki care karna kisi duty jaisa nahi lagta,<br>
+  ye bas naturally ho jaata hai.<br><br>
+  Aap thik ho ya thode low,<br>
+  mujhe bas ye lagta rehta hai<br>
+  ki aap akeli feel na karo.<br><br>
+  Mai hamesha perfect nahi hota,<br>
+  par meri intention hamesha clear hoti hai —<br>
+  aapka acha chahna.
+  <div class="flower" onclick="next(3)">🌺<br>Touch the flower</div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section" id="s4">
+  <h2>🌸 Gentle Reminder</h2>
+  Pari, strong rehna haan 🤍<br>
+  sab theek ho jaayega, dheere dheere.<br><br>
+  Kabhi tension aaye,<br>
+  kabhi mann heavy lage,<br>
+  to ye yaad rakhna —<br>
+  mai idhar hoon.<br><br>
+  Haan maanta hoon,<br>
+  kabhi kabhi galtiyaan ho jaati hain mujhse,<br>
+  par meri feelings kabhi fake nahi rahi.<br><br>
+  Mai waisa insaan nahi hoon<br>
+  jo sirf baaton me care kare…<br>
+  mai sach me aapko value karta hoon 🥺
+  <div class="flower" onclick="next(4)">🌺<br>Touch the flower</div>
+</div>
+
+<!-- SECTION 5 -->
+<div class="section" id="s5">
+  <h2>🌸 Soft Ending</h2>
+  Heyy cutie 😝<br><br>
+  ye sab likhne ka bas ek hi reason tha — <b>aap</b> 🌺<br><br>
+  Agar aaj thoda sa bhi smile aa jaye,<br>
+  ya mann halka lage,<br>
+  to samajh lena ye message apna kaam kar gaya.<br><br>
+  Aur haan Pari,<br>
+  <b>I lovveeeeee uuu pariiiiii 🩷</b><br>
+  jo bhi hua, jaisa bhi hua,<br>
+  I am really sorry.<br><br>
+  — <b>from Sweeti 💗</b>
+</div>
+
+<script>
+function unlock(){
+  if(pass.value==="171205"){
+    lock.style.display="none";
+    s1.style.display="block";
+    timeGreet();
+    hearts();
+    watermark();
+  }else{
+    error.innerText="Are socho socho 😝 aapse related hi hai";
+  }
+}
+
+function next(n){
+  document.getElementById("s"+n).style.display="none";
+  document.getElementById("s"+(n+1)).style.display="block";
+}
+
+/* TIME GREETING */
+function timeGreet(){
+  let h=new Date().getHours();
+  if(h<12) greet.innerText="🌅 Good Morning Pariii";
+  else if(h<18) greet.innerText="☀️ Good Afternoon Pariii";
+  else greet.innerText="🌙 Good Night Pariii";
+}
+
+/* HEARTS */
+function hearts(){
+  setInterval(()=>{
+    let h=document.createElement("div");
+    h.className="heart";
+    h.innerText="💖";
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  },400);
+
+  setInterval(()=>{
+    let h=document.createElement("div");
+    h.className="heart top";
+    h.innerText="💖";
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  },600);
+}
+
+/* WATERMARK */
+function watermark(){
+  setInterval(()=>{
+    let w=document.createElement("div");
+    w.className="watermark";
+    w.innerText="I LOVE YOU PARIII 🩷🫶";
+    w.style.left=Math.random()*60+"vw";
+    w.style.top=Math.random()*70+"vh";
+    document.body.appendChild(w);
+    setTimeout(()=>w.remove(),4000);
+  },2500);
+}
+</script>
+
+</body>
+</html>
